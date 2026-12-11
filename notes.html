@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Notes &amp; Insights · Ricardo Vicente</title>
+  <meta name="claude:search" content="Personal website of a data and business analyst in an editorial, academic style: warm paper background, serif titles, a featured research project and pages on background, education and experience.">
+  <meta name="description" content="Ricardo Vicente, data and business analyst based in Coimbra, Portugal.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:opsz,wght@9..40,400;9..40,500&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/nav.js" defer></script>
+  <script src="js/filter.js" defer></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="mark" href="index.html" aria-label="Ricardo Vicente, home">RV</a>
+    <ul class="menu">
+      <li>
+        <button type="button" aria-expanded="false">About <svg class="chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></button>
+        <ul class="submenu">
+          <li><a href="about.html">Background<small>From anthropology to data analysis</small></a></li>
+          <li><a href="about.html#education">Education<small>BSc and two MSc degrees</small></a></li>
+        </ul>
+      </li>
+      <li>
+        <button type="button" aria-expanded="false">Experience <svg class="chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></button>
+        <ul class="submenu">
+          <li><a href="experience.html">Roles<small>2012 to present</small></a></li>
+          <li><a href="experience.html#skills">Skills and tools</a></li>
+        </ul>
+      </li>
+      <li>
+        <button type="button" aria-expanded="false">Research <svg class="chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></button>
+        <ul class="submenu">
+          <li><a href="publications.html">Publications<small>Peer-reviewed, 2014–2020</small></a></li>
+          <li><a href="projects.html#isca-k">MSc thesis<small>ISCA-k, missing-data imputation</small></a></li>
+        </ul>
+      </li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="notes.html" aria-current="page">Notes &amp; Insights</a></li>
+    </ul>
+    <div class="bar-right">
+      <a class="icon" href="mailto:vicentericardo0@gmail.com" aria-label="Email" title="Email">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="4.5" width="15" height="11" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M3 5l7 6 7-6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>
+      </a>
+      <a class="icon" href="https://www.linkedin.com/in/ricardofvicente" aria-label="LinkedIn" title="LinkedIn">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2" y="2" width="16" height="16" rx="2" fill="currentColor"/><rect x="5" y="8.2" width="2.2" height="7" fill="#F7F4EC"/><circle cx="6.1" cy="5.8" r="1.3" fill="#F7F4EC"/><path d="M9.2 8.2h2.1v1c.4-.7 1.3-1.2 2.4-1.2 1.9 0 2.6 1.2 2.6 3.1v4.1h-2.2v-3.7c0-.9-.3-1.6-1.2-1.6s-1.5.7-1.5 1.7v3.6H9.2z" fill="#F7F4EC"/></svg>
+      </a>
+    </div>
+    <button class="burger" type="button" aria-expanded="false">Menu</button>
+  </div>
+</header>
+
+<main>
+  <section class="page-head">
+    <div class="wrap">
+      <p class="crumb label"><a href="index.html">Home</a> / Notes &amp; Insights</p>
+      <h1>Notes &amp; Insights</h1>
+      <p class="page-lede">Short essays on statistics, data analysis and the things in between.</p>
+    </div>
+  </section>
+
+  <div class="wrap listing">
+    <div class="chips" role="group" aria-label="Filter by category">
+      <button type="button" class="chip is-active" data-filter="all">All</button><button type="button" class="chip" data-filter="statistics">Statistics</button><button type="button" class="chip" data-filter="data-analysis">Data Analysis</button><button type="button" class="chip" data-filter="research">Research</button><button type="button" class="chip" data-filter="history">History</button><button type="button" class="chip" data-filter="opinion">Opinion</button><button type="button" class="chip" data-filter="tools-methods">Tools &amp; Methods</button>
+    </div>
+    <ol class="notes">
+      <li class="note" data-cat="statistics">
+        <div class="note-meta"><span class="label">Statistics</span><span class="date">Forthcoming</span></div>
+        <div class="note-body">
+          <h2><a href="note-template.html">The average: an excellent way to lie without lying</a></h2>
+          <p>Means, medians and skewed distributions, and how a correct number can still mislead.</p>
+        </div>
+      </li>
+      <li class="note" data-cat="opinion">
+        <div class="note-meta"><span class="label">Opinion</span><span class="date">Forthcoming</span></div>
+        <div class="note-body">
+          <h2><a href="note-template.html">Having data is not the same as having information</a></h2>
+          <p>Why the volume of data says little about the questions it can answer.</p>
+        </div>
+      </li>
+      <li class="note" data-cat="history">
+        <div class="note-meta"><span class="label">History</span><span class="date">Forthcoming</span></div>
+        <div class="note-body">
+          <h2><a href="note-template.html">Florence Nightingale and the charts that changed hospitals</a></h2>
+          <p>The diagrams of the Crimean War and the statistical case for sanitary reform.</p>
+        </div>
+      </li>
+      <li class="note" data-cat="statistics">
+        <div class="note-meta"><span class="label">Statistics</span><span class="date">Forthcoming</span></div>
+        <div class="note-body">
+          <h2><a href="note-template.html">The p-value is not what you think</a></h2>
+          <p>What a p-value measures, and the things it is most often mistaken for.</p>
+        </div>
+      </li>
+      <li class="note" data-cat="opinion">
+        <div class="note-meta"><span class="label">Opinion</span><span class="date">Forthcoming</span></div>
+        <div class="note-body">
+          <h2><a href="note-template.html">Not everything needs machine learning</a></h2>
+          <p>When a well-specified regression or a simple rule is the better tool.</p>
+        </div>
+      </li>
+      <li class="note" data-cat="data-analysis">
+        <div class="note-meta"><span class="label">Data Analysis</span><span class="date">Forthcoming</span></div>
+        <div class="note-body">
+          <h2><a href="note-template.html">What is not in the data also matters</a></h2>
+          <p>Missingness, selection and the observations that never made it into the table.</p>
+        </div>
+      </li>
+      <li class="note" data-cat="history">
+        <div class="note-meta"><span class="label">History</span><span class="date">Forthcoming</span></div>
+        <div class="note-body">
+          <h2><a href="note-template.html">A map, an epidemic and the birth of modern epidemiology</a></h2>
+          <p>John Snow, the Broad Street pump and the 1854 cholera outbreak in Soho.</p>
+        </div>
+      </li>
+      <li class="note" data-cat="research">
+        <div class="note-meta"><span class="label">Research</span><span class="date">Forthcoming</span></div>
+        <div class="note-body">
+          <h2><a href="note-template.html">Imputing missing values is not filling empty cells</a></h2>
+          <p>Imputation as inference: assumptions, uncertainty and what gets lost along the way.</p>
+        </div>
+      </li>
+      <li class="note" data-cat="opinion">
+        <div class="note-meta"><span class="label">Opinion</span><span class="date">Forthcoming</span></div>
+        <div class="note-body">
+          <h2><a href="note-template.html">The perfect dashboard can be completely useless</a></h2>
+          <p>On reporting that looks complete and answers nobody’s question.</p>
+        </div>
+      </li>
+      <li class="note" data-cat="data-analysis">
+        <div class="note-meta"><span class="label">Data Analysis</span><span class="date">Forthcoming</span></div>
+        <div class="note-body">
+          <h2><a href="note-template.html">How do you know a training course worked?</a></h2>
+          <p>Designing an evaluation when there is no control group.</p>
+        </div>
+      </li>
+    </ol>
+    <p class="listing-note" hidden>No notes in this category yet.</p>
+  </div>
+</main>
+
+<div class="band">
+  <div class="wrap">
+    <span class="label">Statistical methods · Data analysis · Decision support</span>
+    <span class="stroke" aria-hidden="true"></span>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="wrap">
+    <span>Ricardo Vicente · Coimbra, Portugal</span>
+    <nav aria-label="Contact">
+      <a href="mailto:vicentericardo0@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/ricardofvicente">LinkedIn</a>
+      <a href="https://github.com/R-Vicente">GitHub</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
