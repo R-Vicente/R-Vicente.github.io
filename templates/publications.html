@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% import "partials/macros.html" as m %}
+{% set section = "research" %}
+{% set scripts = ["sidenav.js"] %}
+{% block main %}
+{{ m.page_head(site, page, base) }}
+
+  <div class="wrap layout">
+{{ m.sidenav(site, [page.context, page.list]) }}
+
+    <div class="content">
+      <section id="context" class="block">
+        <h2>{{ page.context.heading }}</h2>
+{{ m.prose(page.context.paragraphs) }}
+      </section>
+
+      <section id="list" class="block">
+        <h2>{{ page.list.heading }}</h2>
+{{ m.entries(page.list.entries) }}
+      </section>
+    </div>
+  </div>
+{% endblock %}

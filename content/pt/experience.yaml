@@ -1,0 +1,58 @@
+title: Experiência · Ricardo Vicente
+h1: Experiência
+lede: Investigação, consultoria estatística, gestão de operações e análise de negócio, de 2012 até hoje.
+
+roles:
+  id: roles
+  heading: Funções
+  entries:
+    - when: 2023 – actual
+      title: Business &amp; Data Analyst
+      where: HopeResults · operação Ucall (Angola) · Coimbra, Lisboa e Luanda
+      bullets:
+        - Único analista de dados numa operação que serve mais de 40 contas de clientes em banca, seguros, administração pública, aviação e telecomunicações.
+        - Responsável pelo ciclo de previsão da procura para as filas de voz e redes sociais, com uma média de cerca de 3500 contactos por dia. Os modelos a 30 dias estão em produção há mais de um ano, com um erro médio diário de cerca de 8%, acompanhados de análise semanal de cobertura e relatórios de erro de previsão.
+        - "Construí a análise de absentismo de toda a empresa: relatórios trimestrais, um sistema de alertas diário e métricas de Bradford Factor e de períodos de ausência que separam as faltas curtas e frequentes dos casos de longa duração."
+        - Usei análise de redes sociais para detectar padrões de ausência conjunta entre colaboradores, como contributo para a composição dos turnos.
+        - Construí o caso de negócio analítico para uma nova operação de vendas outbound, combinando modelos de dados em painel com previsão sazonal e projecções de cenários.
+        - Desenho e mantenho os relatórios em Power BI e Excel usados nas várias contas, com actualização diária automática.
+    - when: 2020 – 2023
+      title: Workforce Management Specialist
+      where: Foundever · conta Airbnb · Coimbra
+      bullets:
+        - Monitorização da operação em tempo real, para detectar desvios a tempo de agir.
+        - Construção e análise dos relatórios intradiários e históricos que davam à gestão e ao cliente a visão dos KPI, tendências e eficiência.
+        - Elaboração dos horários dos agentes, equilibrando a carga prevista com as restrições operacionais.
+        - Desenvolvimento de ferramentas internas em Google Apps Script e Google Sheets, usadas diariamente pela equipa de análise.
+    - when: "2019"
+      title: Analista de Dados
+      where: Unidade de Investigação em Ciências da Saúde · Coimbra
+      bullets:
+        - Analista de dados no TecPrevInf, um projecto de investigação financiado pelo CENTRO 2020 sobre a adopção de inovação tecnológica nas práticas de enfermagem para a prevenção da infecção.
+        - Tratamento e análise dos dados do projecto e co-autoria das publicações resultantes.
+    - when: 2017 – 2019
+      title: Analista de Dados e Consultor Estatístico
+      where: Trabalho independente
+      bullets:
+        - Consultoria estatística para investigação de mestrado e doutoramento em psicologia, economia, biologia, medicina, engenharia do ambiente e ciências do desporto.
+        - Trabalho com investigadores no desenho dos estudos, na estratégia de análise e na interpretação dos resultados.
+    - when: 2012 – 2017
+      title: Investigador e Professor Convidado
+      where: Centro de Ciências Forenses e Laboratório de Antropologia Forense, Universidade de Coimbra · Coimbra
+      bullets:
+        - "Investigação aplicada em identificação forense: recolha, tratamento e análise estatística de dados."
+        - Aulas teóricas e práticas de antropologia forense e de estatística forense.
+        - "MEPROCS (2012–2014): recolha e análise de dados craniofaciais para um projecto europeu sobre novos métodos de identificação, e desenho dos estudos de validação que os testaram entre laboratórios."
+        - Co-autor de artigos com revisão por pares e de um capítulo de livro, listados em <a href="publications.html">Publicações</a>.
+
+skills:
+  id: skills
+  heading: Competências e ferramentas
+  tools:
+    - {label: Linguagens, value: "Python · SQL (SQL Server) · VBA · Google Apps Script"}
+    - {label: Python, value: "pandas, NumPy, SciPy · scikit-learn, XGBoost, LightGBM · Matplotlib, Seaborn, Plotly"}
+    - {label: Estatística, value: "Regressão e inferência · Testes de hipóteses · Métodos bayesianos · Dados em falta (MCAR, MAR, MNAR)"}
+    - {label: Modelação, value: "Séries temporais e previsão · Classificação e clustering · Validação e backtesting · Explicabilidade (SHAP)"}
+    - {label: Relatórios, value: "Power BI (DAX, Power Query) · Excel, incluindo macros · SPSS"}
+    - {label: Ambiente, value: "Git · Jupyter · VS Code"}
+    - {label: Áreas, value: "Contact centers e gestão de operações · Business intelligence · Dados de saúde e populacionais · Investigação aplicada"}

@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% import "partials/macros.html" as m %}
+{% set section = "home" %}
+{% block main %}
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-text">
+        <h1>Ricardo<br>Vicente</h1>
+        <span class="rule" aria-hidden="true"></span>
+        <p class="tagline">{{ page.tagline }}</p>
+        <p class="lede">{{ page.lede }}</p>
+      </div>
+
+      <article class="featured">
+        <span class="label">{{ page.featured.label }}</span>
+        <h2>{{ page.featured.title }}</h2>
+        <p class="sub">{{ page.featured.subtitle }}</p>
+        <div class="tags">{% for t in page.featured.tags %}<span class="tag">{{ t }}</span>{% endfor %}</div>
+{% include "partials/isca-k.svg.html" %}
+        <a class="feat-link" href="{{ base }}{{ page.featured.href }}">{{ page.featured.link }} {{ m.arrow() }}</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="latest">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>{{ page.latest.heading }}</h2>
+        <a href="{{ base }}{{ page.latest.href }}">{{ page.latest.link }} {{ m.arrow() }}</a>
+      </div>
+      <div class="cards">
+{% for c in page.latest.cards %}
+        <a class="card" href="{{ base }}{{ c.href }}">
+          <div class="card-meta"><span class="label">{{ c.kind }}</span><span class="date">{{ c.date }}</span></div>
+          <h3>{{ c.title }}</h3>
+          <p>{{ c.text }}</p>
+          <div class="card-foot"><span>{{ c.foot }}</span>{{ m.arrow() }}</div>
+        </a>
+{% endfor %}
+      </div>
+    </div>
+  </section>
+{% endblock %}

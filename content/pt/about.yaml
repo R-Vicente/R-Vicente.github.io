@@ -1,0 +1,46 @@
+title: Sobre · Ricardo Vicente
+h1: Sobre
+lede: Antropologia, ciências forenses e análise de dados, e a pergunta que as liga.
+
+background:
+  id: background
+  heading: Percurso
+  paragraphs:
+    - >-
+      O meu caminho até à análise de dados não foi em linha recta: uma licenciatura em Antropologia, um mestrado em Ciências Forenses e um segundo mestrado em Análise de Dados e Sistemas de Apoio à Decisão. Vista de relance, parece uma série de saltos entre áreas sem relação. Há uma pergunta por baixo de tudo isto: como é que uma estrutura continua a guardar informação sobre algo que já lá não está.
+    - >-
+      Trabalhei dos dois lados desse problema. Nos concheiros de Muge, os fragmentos pouco diziam sozinhos e diziam muito quando se sabia ao lado de quê tinham estado. Na enfermaria da época napoleónica do Convento de Santa Clara, em Coimbra, passava-se o mesmo: a disposição dos achados importava mais do que qualquer um deles. A minha primeira tese estimava a idade à morte a partir da clavícula. Uma clavícula não regista uma idade, mas a forma como as suas partes mudam em conjunto estreita o intervalo de idades que continuam possíveis.
+    - >-
+      Um valor em falta numa base de dados é o mesmo problema com outros objectos. O valor desaparece enquanto observação, mas não enquanto parte de uma estrutura de dependências, e enquanto essas relações se mantêm, mantém-se também informação sobre o que está ausente.
+    - >-
+      A análise de negócio acabou por ser outra vez o mesmo exercício. A maior parte das análises procura algo que não era visível antes de começarem, e as conclusões mais úteis são muitas vezes aquelas sobre as quais ninguém se tinha lembrado de perguntar.
+    - >-
+      Prefiro fazer esse trabalho eu próprio, escrever o código e construir a análise passo a passo, porque a maior parte do que chego a perceber sobre um problema aparece enquanto o faço. Vivo em Coimbra e trabalho sobretudo com Python, SQL e Power BI, com um interesse particular por métodos estatísticos e abordagens bayesianas.
+
+education:
+  id: education
+  heading: Formação
+  entries:
+    - when: 2024 – 2026
+      title: Mestrado em Análise de Dados e Sistemas de Apoio à Decisão
+      where: Coimbra Business School (ISCAC), Instituto Politécnico de Coimbra
+      text:
+        - >-
+          Classificação final de 18 valores. Dissertação (19 valores): <i>ISCA-k: Um método adaptativo de imputação por vizinhos mais próximos para dados mistos</i>. Ver <a href="projects.html#isca-k">Projectos</a>.
+      links:
+        - {label: Programa, href: "https://www.ipc.pt/en/formative-offer/iscac/master/master-in-data-analysis-and-decision-supporting-systems/"}
+    - when: 2010 – 2012
+      title: Mestrado em Medicina Legal e Ciências Forenses
+      where: Faculdade de Medicina, Universidade de Coimbra
+      text:
+        - "Classificação final de 18 valores. Tese: <i>Age at Death Estimation using the Clavicle: a Bayesian Approach</i>."
+      links:
+        - {label: Tese, href: "https://estudogeral.uc.pt/handle/10316/31997?mode=full"}
+        - {label: Programa, href: "https://apps.uc.pt/courses/en/course/1392"}
+    - when: 2007 – 2010
+      title: Licenciatura em Antropologia
+      where: Universidade de Coimbra
+      text:
+        - Classificação final de 17 valores.
+      links:
+        - {label: Programa, href: "https://www.uc.pt/en/fctuc/dcv/graduations/graduation-in-anthropology/"}

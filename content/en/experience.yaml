@@ -1,0 +1,58 @@
+title: Experience · Ricardo Vicente
+h1: Experience
+lede: Research, statistical consulting, workforce operations and business analysis, from 2012 to the present.
+
+roles:
+  id: roles
+  heading: Roles
+  entries:
+    - when: 2023 – present
+      title: Business &amp; Data Analyst
+      where: HopeResults · Ucall operation (Angola) · Coimbra, Lisbon and Luanda
+      bullets:
+        - Sole data analyst in an operation serving more than 40 client accounts across banking, insurance, government, aviation and telecommunications.
+        - Own the demand forecasting cycle for voice and social-media queues averaging about 3,500 contacts a day. The 30-day-ahead models have been in production for over a year at around 8% mean daily error, with weekly coverage analysis and forecast-error reporting.
+        - "Built the company-wide absenteeism analysis: quarterly reporting, a daily alert system, and Bradford Factor and absence-spell metrics that separate frequent short absences from long-term cases."
+        - Used social network analysis to detect co-absence patterns between employees, as input to shift composition.
+        - Built the analytical business case for a new outbound sales operation, combining panel models with seasonal forecasting and scenario projections.
+        - Design and maintain the Power BI and Excel reporting used across accounts, with automated daily refresh.
+    - when: 2020 – 2023
+      title: Workforce Management Specialist
+      where: Foundever · Airbnb account · Coimbra
+      bullets:
+        - Monitored operations in real time to catch deviations early enough to act on them.
+        - Built and analysed the intraday and historical reporting that gave management and the client their view of KPIs, trends and efficiency.
+        - Produced agent schedules balancing forecast workload against operational constraints.
+        - Developed internal tools in Google Apps Script and Google Sheets, used daily by the analysis team.
+    - when: "2019"
+      title: Data Analyst
+      where: Research Unit for Health Sciences · Coimbra
+      bullets:
+        - Data analyst on TecPrevInf, a research project funded by CENTRO 2020 on the adoption of technological innovation in nursing practice for infection prevention.
+        - Processed and analysed the project data and co-authored the resulting publications.
+    - when: 2017 – 2019
+      title: Data Analyst &amp; Statistical Consultant
+      where: Freelance
+      bullets:
+        - Statistical consulting for master’s and doctoral research in psychology, economics, biology, medicine, environmental engineering and sports science.
+        - Worked with researchers on study design, analytical strategy and the interpretation of results.
+    - when: 2012 – 2017
+      title: Researcher &amp; Invited Lecturer
+      where: Forensic Sciences Centre and Laboratory of Forensic Anthropology, University of Coimbra · Coimbra
+      bullets:
+        - "Applied research in forensic identification: data collection, processing and statistical analysis."
+        - Lectured and ran practical sessions in forensic anthropology and forensic statistics.
+        - "MEPROCS (2012–2014): collected and analysed craniofacial data for a European project on new identification methods, and designed the validation studies that tested them across laboratories."
+        - Co-authored peer-reviewed articles and a book chapter, listed under <a href="publications.html">Publications</a>.
+
+skills:
+  id: skills
+  heading: Skills and tools
+  tools:
+    - {label: Languages, value: "Python · SQL (SQL Server) · VBA · Google Apps Script"}
+    - {label: Python, value: "pandas, NumPy, SciPy · scikit-learn, XGBoost, LightGBM · Matplotlib, Seaborn, Plotly"}
+    - {label: Statistics, value: "Regression and inference · Hypothesis testing · Bayesian methods · Missing data (MCAR, MAR, MNAR)"}
+    - {label: Modelling, value: "Time series and forecasting · Classification and clustering · Validation and backtesting · Explainability (SHAP)"}
+    - {label: Reporting, value: "Power BI (DAX, Power Query) · Excel, including macros · SPSS"}
+    - {label: Environment, value: "Git · Jupyter · VS Code"}
+    - {label: Domains, value: "Contact-centre and workforce operations · Business intelligence · Health and population data · Applied research"}

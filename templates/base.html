@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}{{ page.title }}{% endblock %}</title>
+  <meta name="claude:search" content="{{ site.search_meta }}">
+  <meta name="description" content="{{ site.meta_description }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?{{ page.fonts | default("") }}family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:opsz,wght@9..40,400;9..40,500&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="{{ root }}css/style.css">
+  <script src="{{ root }}js/nav.js" defer></script>
+{% for script in scripts | default([]) %}
+  <script src="{{ root }}js/{{ script }}" defer></script>
+{% endfor %}
+{% for v in versions %}
+  <link rel="alternate" hreflang="{{ v.lang }}" href="{{ v.url }}">
+{% endfor %}
+{% if versions %}
+  <link rel="alternate" hreflang="x-default" href="{{ versions[0].url }}">
+{% endif %}
+</head>
+<body>
+
+{% include "partials/topbar.html" %}
+
+<main>
+{% block main %}{% endblock %}
+</main>
+
+{% include "partials/footer.html" %}
+
+</body>
+</html>

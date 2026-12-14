@@ -1,0 +1,7 @@
+# A lista de artigos é gerada a partir de content/notes/*.en.html (não se edita aqui).
+title: Notes &amp; Insights · Ricardo Vicente
+h1: Notes &amp; Insights
+lede: Short essays on statistics, data analysis and the things in between.
+filter_label: Filter by category
+all: All
+empty: No notes in this category yet.

@@ -1,0 +1,42 @@
+{% set chev %}<svg class="chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>{% endset %}
+<header class="topbar">
+  <div class="wrap">
+    <a class="mark" href="{{ base }}index.html" aria-label="{{ site.home_label }}">RV</a>
+    <ul class="menu">
+{% for item in site.menu %}
+{% if item.links is defined %}
+      <li>
+        <button type="button" aria-expanded="false"{% if item.id == section %} aria-current="page"{% endif %}>{{ item.label }} {{ chev }}</button>
+        <ul class="submenu">
+{% for link in item.links %}
+          <li><a href="{{ base }}{{ link.href }}">{{ link.label }}{% if link.note is defined %}<small>{{ link.note }}</small>{% endif %}</a></li>
+{% endfor %}
+        </ul>
+      </li>
+{% else %}
+      <li><a href="{{ base }}{{ item.href }}"{% if item.id == section %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+{% endif %}
+{% endfor %}
+    </ul>
+    <div class="bar-right">
+      <a class="icon" href="mailto:{{ site.email }}" aria-label="{{ site.email_label }}" title="{{ site.email_label }}">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="4.5" width="15" height="11" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M3 5l7 6 7-6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>
+      </a>
+      <a class="icon" href="{{ site.linkedin }}" aria-label="LinkedIn" title="LinkedIn">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2" y="2" width="16" height="16" rx="2" fill="currentColor"/><rect x="5" y="8.2" width="2.2" height="7" fill="#F7F4EC"/><circle cx="6.1" cy="5.8" r="1.3" fill="#F7F4EC"/><path d="M9.2 8.2h2.1v1c.4-.7 1.3-1.2 2.4-1.2 1.9 0 2.6 1.2 2.6 3.1v4.1h-2.2v-3.7c0-.9-.3-1.6-1.2-1.6s-1.5.7-1.5 1.7v3.6H9.2z" fill="#F7F4EC"/></svg>
+      </a>
+    </div>
+{% if versions %}
+    <nav class="lang" aria-label="{{ site.lang_label }}">
+{% for v in versions %}
+{% if v.current %}
+      <span aria-current="true">{{ v.label }}</span>
+{% else %}
+      <a href="{{ v.href }}" hreflang="{{ v.lang }}" lang="{{ v.lang }}">{{ v.label }}</a>
+{% endif %}
+{% endfor %}
+    </nav>
+{% endif %}
+    <button class="burger" type="button" aria-expanded="false">{{ site.menu_button }}</button>
+  </div>
+</header>

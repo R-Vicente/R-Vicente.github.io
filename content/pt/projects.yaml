@@ -1,0 +1,20 @@
+title: Projectos · Ricardo Vicente
+h1: Projectos
+lede: Análises e métodos, com os dados e o código necessários para os reproduzir.
+note: Novos projectos são acrescentados aqui à medida que ficam concluídos.
+
+projects:
+  - id: isca-k
+    category: Investigação
+    date: "2026"
+    title: ISCA-k
+    subtitle: Um método adaptativo de vizinhos mais próximos para imputar valores em falta em dados mistos.
+    text:
+      - >-
+        Dissertação de mestrado, Coimbra Business School, com orientação de Francisco Antunes. Título original: <i>ISCA-k: Um método adaptativo de imputação por vizinhos mais próximos para dados mistos</i>.
+      - >-
+        O método pondera cada variável pela informação mútua que partilha com a variável a imputar, adapta o número de vizinhos a cada observação e mede a proximidade com uma distância de Gower generalizada. Foi comparado com seis alternativas optimizadas, em doze conjuntos de dados públicos e dez cenários de dados em falta.
+    tags: [Dados em falta, Python, Métodos estatísticos]
+    links:
+      - {label: Código no GitHub, href: "https://github.com/R-Vicente"}
+    soon: Descrição completa em preparação

@@ -1,0 +1,46 @@
+title: About · Ricardo Vicente
+h1: About
+lede: Anthropology, forensic science and data analysis, and the question that connects them.
+
+background:
+  id: background
+  heading: Background
+  paragraphs:
+    - >-
+      My route into data analysis was not a straight line: a degree in Anthropology, a Master’s in Forensic Sciences, and a second Master’s in Data Analysis and Decision Support Systems. Seen quickly, that looks like a series of jumps between unrelated fields. One question runs underneath all of it: how a structure keeps holding information about something that is no longer there.
+    - >-
+      I have worked on both sides of that problem. In the shell middens at Muge, fragments meant little on their own and a great deal once you knew what they had been lying next to. In the Napoleonic-era infirmary at the Convento de Santa Clara in Coimbra it was the same: the arrangement of the finds mattered more than any single one. My first thesis estimated age at death from the clavicle. A clavicle does not record an age, but the way its parts change together narrows the range of ages that remain possible.
+    - >-
+      A missing value in a dataset is the same problem on different objects. The value disappears as an observation, but not as part of a structure of dependencies, and while those relationships hold, so does information about what is absent.
+    - >-
+      Business analysis turned out to be the same exercise again. Most analyses are a search for something that was not visible before they started, and the most useful findings are often the ones nobody had thought to ask about.
+    - >-
+      I prefer to do that work myself, writing the code and building the analysis step by step, because most of what I come to understand about a problem appears while doing it. I am based in Coimbra and work mainly in Python, SQL and Power BI, with a particular interest in statistical methods and Bayesian approaches.
+
+education:
+  id: education
+  heading: Education
+  entries:
+    - when: 2024 – 2026
+      title: MSc in Data Analysis and Decision Support Systems
+      where: Coimbra Business School (ISCAC), Polytechnic Institute of Coimbra
+      text:
+        - >-
+          Final grade 18/20. Dissertation (19/20): <i>ISCA-k: Um método adaptativo de imputação por vizinhos mais próximos para dados mistos</i>, an adaptive nearest-neighbour imputation method for mixed-type data. See <a href="projects.html#isca-k">Projects</a>.
+      links:
+        - {label: Programme, href: "https://www.ipc.pt/en/formative-offer/iscac/master/master-in-data-analysis-and-decision-supporting-systems/"}
+    - when: 2010 – 2012
+      title: MSc in Legal Medicine and Forensic Sciences
+      where: Faculty of Medicine, University of Coimbra
+      text:
+        - "Final grade 18/20. Thesis: <i>Age at Death Estimation using the Clavicle: a Bayesian Approach</i>."
+      links:
+        - {label: Thesis, href: "https://estudogeral.uc.pt/handle/10316/31997?mode=full"}
+        - {label: Programme, href: "https://apps.uc.pt/courses/en/course/1392"}
+    - when: 2007 – 2010
+      title: BSc in Anthropology
+      where: University of Coimbra
+      text:
+        - Final grade 17/20.
+      links:
+        - {label: Programme, href: "https://www.uc.pt/en/fctuc/dcv/graduations/graduation-in-anthropology/"}

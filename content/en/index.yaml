@@ -1,0 +1,37 @@
+title: Ricardo Vicente · Data &amp; Business Analyst
+tagline: Data &amp; Business Analyst
+lede: Demand forecasting, workforce analytics and reporting for contact-centre operations, with a background in applied statistics and forensic research.
+
+featured:
+  label: Featured project
+  title: ISCA-k
+  subtitle: An adaptive nearest-neighbour method for imputing missing values in mixed-type data.
+  tags: [Research, Python, Statistical methods]
+  image_label: Three clusters of observations; one incomplete point is linked to its nearest neighbours
+  link: Explore the project
+  href: projects.html#isca-k
+
+latest:
+  heading: Latest additions
+  link: All projects and notes
+  href: projects.html
+  # Três cartões, escolhidos à mão. href é relativo à raiz da língua.
+  cards:
+    - kind: Note
+      date: Dec 2026
+      title: The average salary is nobody’s salary. Or is it?
+      text: What the average answers, and what it doesn’t.
+      foot: Statistics
+      href: notes/average-salary.html
+    - kind: Project
+      date: "2026"
+      title: ISCA-k
+      text: An adaptive nearest-neighbour imputation method for mixed-type data.
+      foot: Research
+      href: projects.html#isca-k
+    - kind: Publication
+      date: "2020"
+      title: The flushing procedure in nursing practices
+      text: Cross-sectional study with Portuguese and Brazilian nurses. Heliyon.
+      foot: Health research
+      href: publications.html

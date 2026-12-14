@@ -1,0 +1,37 @@
+title: Ricardo Vicente · Analista de Dados e de Negócio
+tagline: Data &amp; Business Analyst
+lede: Previsão da procura, análise de recursos humanos e relatórios para operações de contact center, com formação em estatística aplicada e investigação forense.
+
+featured:
+  label: Projecto em destaque
+  title: ISCA-k
+  subtitle: Um método adaptativo de vizinhos mais próximos para imputar valores em falta em dados mistos.
+  tags: [Investigação, Python, Métodos estatísticos]
+  image_label: Três grupos de observações; um ponto incompleto está ligado aos seus vizinhos mais próximos
+  link: Ver o projecto
+  href: projects.html#isca-k
+
+latest:
+  heading: Últimas novidades
+  link: Todos os projectos e artigos
+  href: projects.html
+  # Três cartões, escolhidos à mão. href é relativo à raiz da língua.
+  cards:
+    - kind: Artigo
+      date: dez 2026
+      title: O salário médio não é o salário de ninguém. Ou é?
+      text: O que a média responde, e o que não responde.
+      foot: Estatística
+      href: notes/average-salary.html
+    - kind: Projecto
+      date: "2026"
+      title: ISCA-k
+      text: Um método adaptativo de imputação por vizinhos mais próximos para dados mistos.
+      foot: Investigação
+      href: projects.html#isca-k
+    - kind: Publicação
+      date: "2020"
+      title: The flushing procedure in nursing practices
+      text: Estudo transversal com enfermeiros portugueses e brasileiros. Heliyon.
+      foot: Investigação em saúde
+      href: publications.html

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects · Ricardo Vicente</title>
+  <meta name="claude:search" content="Personal website of a data and business analyst in an editorial, academic style: warm paper background, serif titles, a featured research project and pages on background, education and experience.">
+  <meta name="description" content="Ricardo Vicente, data and business analyst based in Coimbra, Portugal.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:opsz,wght@9..40,400;9..40,500&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/nav.js" defer></script>
+  <link rel="alternate" hreflang="pt" href="https://r-vicente.github.io/projects.html">
+  <link rel="alternate" hreflang="en" href="https://r-vicente.github.io/en/projects.html">
+  <link rel="alternate" hreflang="x-default" href="https://r-vicente.github.io/projects.html">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="mark" href="index.html" aria-label="Ricardo Vicente, home">RV</a>
+    <ul class="menu">
+      <li>
+        <button type="button" aria-expanded="false">About <svg class="chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></button>
+        <ul class="submenu">
+          <li><a href="about.html">Background<small>From anthropology to data analysis</small></a></li>
+          <li><a href="about.html#education">Education<small>BSc and two MSc degrees</small></a></li>
+        </ul>
+      </li>
+      <li>
+        <button type="button" aria-expanded="false">Experience <svg class="chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></button>
+        <ul class="submenu">
+          <li><a href="experience.html">Roles<small>2012 to present</small></a></li>
+          <li><a href="experience.html#skills">Skills and tools</a></li>
+        </ul>
+      </li>
+      <li>
+        <button type="button" aria-expanded="false">Research <svg class="chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></button>
+        <ul class="submenu">
+          <li><a href="publications.html">Publications<small>Peer-reviewed, 2014–2020</small></a></li>
+          <li><a href="projects.html#isca-k">MSc thesis<small>ISCA-k, missing-data imputation</small></a></li>
+        </ul>
+      </li>
+      <li><a href="projects.html" aria-current="page">Projects</a></li>
+      <li><a href="notes.html">Notes &amp; Insights</a></li>
+    </ul>
+    <div class="bar-right">
+      <a class="icon" href="mailto:vicentericardo0@gmail.com" aria-label="Email" title="Email">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="4.5" width="15" height="11" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M3 5l7 6 7-6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>
+      </a>
+      <a class="icon" href="https://www.linkedin.com/in/ricardofvicente" aria-label="LinkedIn" title="LinkedIn">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2" y="2" width="16" height="16" rx="2" fill="currentColor"/><rect x="5" y="8.2" width="2.2" height="7" fill="#F7F4EC"/><circle cx="6.1" cy="5.8" r="1.3" fill="#F7F4EC"/><path d="M9.2 8.2h2.1v1c.4-.7 1.3-1.2 2.4-1.2 1.9 0 2.6 1.2 2.6 3.1v4.1h-2.2v-3.7c0-.9-.3-1.6-1.2-1.6s-1.5.7-1.5 1.7v3.6H9.2z" fill="#F7F4EC"/></svg>
+      </a>
+    </div>
+    <nav class="lang" aria-label="Language">
+      <a href="../projects.html" hreflang="pt" lang="pt">PT</a>
+      <span aria-current="true">EN</span>
+    </nav>
+    <button class="burger" type="button" aria-expanded="false">Menu</button>
+  </div>
+</header>
+
+<main>
+  <section class="page-head">
+    <div class="wrap">
+      <p class="crumb label"><a href="index.html">Home</a> / Projects</p>
+      <h1>Projects</h1>
+      <p class="page-lede">Analyses and methods, with the data and code needed to reproduce them.</p>
+    </div>
+  </section>
+
+  <div class="wrap listing">
+    <ol class="items">
+      <li class="item" id="isca-k">
+        <div class="item-meta"><span class="label">Research</span><span class="date">2026</span></div>
+        <div class="item-body">
+          <h2>ISCA-k</h2>
+          <p class="item-sub">An adaptive nearest-neighbour method for imputing missing values in mixed-type data.</p>
+          <p>MSc dissertation, Coimbra Business School, supervised by Francisco Antunes. Original title: <i>ISCA-k: Um método adaptativo de imputação por vizinhos mais próximos para dados mistos</i>.</p>
+          <p>The method weights each variable by the mutual information it shares with the variable being imputed, adapts the number of neighbours to each observation, and measures proximity with a generalised Gower distance. It was benchmarked against six tuned alternatives on twelve public datasets under ten missingness conditions.</p>
+          <div class="tags"><span class="tag">Missing data</span><span class="tag">Python</span><span class="tag">Statistical methods</span></div>
+          <p class="item-links"><a href="https://github.com/R-Vicente">Code on GitHub</a><span class="soon">Full write-up in preparation</span></p>
+        </div>
+      </li>
+    </ol>
+    <p class="listing-note">New projects are added here as they are completed.</p>
+  </div>
+</main>
+
+<div class="band">
+  <div class="wrap">
+    <span class="label">Statistical methods · Data analysis · Decision support</span>
+    <span class="stroke" aria-hidden="true"></span>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="wrap">
+    <span>Ricardo Vicente · Coimbra, Portugal</span>
+    <nav aria-label="Contact">
+      <a href="mailto:vicentericardo0@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/ricardofvicente">LinkedIn</a>
+      <a href="https://github.com/R-Vicente">GitHub</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

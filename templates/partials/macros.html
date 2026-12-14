@@ -1,0 +1,62 @@
+{% macro arrow() %}<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>{% endmacro %}
+
+{% macro page_head(site, page, base) %}
+  <section class="page-head">
+    <div class="wrap">
+      <p class="crumb label"><a href="{{ base }}index.html">{{ site.home_crumb }}</a> / {{ page.crumb | default(page.h1) }}</p>
+      <h1>{{ page.h1 }}</h1>
+      <p class="page-lede">{{ page.lede }}</p>
+    </div>
+  </section>
+{%- endmacro %}
+
+{% macro sidenav(site, sections) %}
+    <nav class="sidenav" aria-label="{{ site.on_this_page }}">
+{% for s in sections %}
+      <a href="#{{ s.id }}">{{ s.heading }}</a>
+{% endfor %}
+    </nav>
+{%- endmacro %}
+
+{% macro entries(items) %}
+        <ol class="entries">
+{% for e in items %}
+          <li class="entry">
+            <div class="entry-when">{{ e.when }}{% if e.type is defined %}<span class="entry-type">{{ e.type }}</span>{% endif %}</div>
+            <div class="entry-body">
+              <h3>{{ e.title }}</h3>
+{% if e.authors is defined %}
+              <p class="authors">{{ e.authors }}</p>
+{% endif %}
+{% if e.where is defined %}
+              <p class="entry-where">{{ e.where }}</p>
+{% endif %}
+{% for p in e.text | default([]) %}
+              <p>{{ p }}</p>
+{% endfor %}
+{% if e.bullets is defined %}
+              <ul class="bullets">
+{% for b in e.bullets %}
+                <li>{{ b }}</li>
+{% endfor %}
+              </ul>
+{% endif %}
+{% if e.doi is defined %}
+              <p class="entry-links"><a href="https://doi.org/{{ e.doi }}">DOI</a></p>
+{% endif %}
+{% if e.links is defined %}
+              <p class="entry-links">{% for l in e.links %}<a href="{{ l.href }}">{{ l.label }}</a>{% endfor %}</p>
+{% endif %}
+            </div>
+          </li>
+{% endfor %}
+        </ol>
+{%- endmacro %}
+
+{% macro prose(paragraphs) %}
+        <div class="prose">
+{% for p in paragraphs %}
+          <p>{{ p }}</p>
+{% endfor %}
+        </div>
+{%- endmacro %}

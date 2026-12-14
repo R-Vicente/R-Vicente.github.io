@@ -1,0 +1,20 @@
+title: Projects · Ricardo Vicente
+h1: Projects
+lede: Analyses and methods, with the data and code needed to reproduce them.
+note: New projects are added here as they are completed.
+
+projects:
+  - id: isca-k
+    category: Research
+    date: "2026"
+    title: ISCA-k
+    subtitle: An adaptive nearest-neighbour method for imputing missing values in mixed-type data.
+    text:
+      - >-
+        MSc dissertation, Coimbra Business School, supervised by Francisco Antunes. Original title: <i>ISCA-k: Um método adaptativo de imputação por vizinhos mais próximos para dados mistos</i>.
+      - >-
+        The method weights each variable by the mutual information it shares with the variable being imputed, adapts the number of neighbours to each observation, and measures proximity with a generalised Gower distance. It was benchmarked against six tuned alternatives on twelve public datasets under ten missingness conditions.
+    tags: [Missing data, Python, Statistical methods]
+    links:
+      - {label: Code on GitHub, href: "https://github.com/R-Vicente"}
+    soon: Full write-up in preparation

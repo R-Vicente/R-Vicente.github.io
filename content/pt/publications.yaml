@@ -1,0 +1,67 @@
+title: Publicações · Ricardo Vicente
+h1: Publicações
+lede: Trabalho com revisão por pares em antropologia forense, identificação craniofacial e investigação em saúde, 2014–2020.
+
+context:
+  id: context
+  heading: Contexto
+  paragraphs:
+    - >-
+      Entre 2012 e 2019 trabalhei como investigador no Centro de Ciências Forenses da Universidade de Coimbra e, mais tarde, na Unidade de Investigação em Ciências da Saúde. A maior parte destas publicações vem do MEPROCS, um projecto europeu sobre sobreposição craniofacial que juntou laboratórios forenses de toda a Europa para testar se as diferentes abordagens de identificação chegam às mesmas conclusões.
+    - >-
+      O tema que se repete é a avaliação de métodos. Vários destes artigos existem porque uma técnica muito usada nunca tinha sido validada entre laboratórios, e os resultados nem sempre confirmaram o que os especialistas assumiam.
+
+list:
+  id: list
+  heading: Publicações com revisão por pares
+  # Os títulos ficam na língua original da publicação.
+  # Autores: o próprio nome vai a negrito com <b>…</b>. A revista vai em <i>…</i>.
+  entries:
+    - when: "2020"
+      type: Capítulo de livro
+      title: "Handbook on Craniofacial Superimposition: The MEPROCS Project"
+      authors: Damas, S., Cordón, O., &amp; Ibáñez, O. (eds.). Contribuição com um capítulo.
+      where: <i>Springer</i>
+      doi: 10.1007/978-3-319-11137-7
+    - when: "2020"
+      type: Artigo
+      title: "The flushing procedure in nursing practices: a cross-sectional study with Portuguese and Brazilian nurses"
+      authors: Parreira, P., <b>Vicente, R.</b>, Bernardes, R.A., et al.
+      where: <i>Heliyon</i>
+      doi: 10.1016/j.heliyon.2020.e04579
+    - when: "2016"
+      type: Artigo
+      title: "MEPROCS framework for craniofacial superimposition: validation study"
+      authors: Ibáñez, O., <b>Vicente, R.</b>, Navega, D., Campomanes-Álvarez, C., Cattaneo, C., Jankauskas, R., et al.
+      where: <i>Legal Medicine</i>
+      doi: 10.1016/j.legalmed.2016.10.007
+    - when: "2016"
+      type: Artigo
+      title: Study on the criteria for assessing skull–face correspondence in craniofacial superimposition
+      authors: Ibáñez, O., Valsecchi, A., Cavalli, F., Huete, M., Campomanes-Álvarez, B.R., Campomanes-Álvarez, C., <b>Vicente, R.</b>, et al.
+      where: <i>Legal Medicine</i>
+      doi: 10.1016/j.legalmed.2016.09.009
+    - when: "2015"
+      type: Artigo
+      title: Study on the performance of different craniofacial superimposition approaches
+      authors: Ibáñez, O., <b>Vicente, R.</b>, Navega, D.S., Wilkinson, C., Jayaprakash, P.T., Huete, M., Briers, T., et al.
+      where: <i>Forensic Science International</i>
+      doi: 10.1016/j.forsciint.2015.05.030
+    - when: "2014"
+      type: Artigo
+      title: "A new forensic collection housed at the University of Coimbra: the 21st century identified skeletal collection"
+      authors: Ferreira, M.T., <b>Vicente, R.</b>, Navega, D., Gonçalves, D., Curate, F., &amp; Cunha, E.
+      where: <i>Forensic Science International</i>
+      doi: 10.1016/j.forsciint.2014.09.021
+    - when: "2014"
+      type: Artigo
+      title: "AncesTrees: ancestry estimation with randomized decision trees"
+      authors: Navega, D., Coelho, C., <b>Vicente, R.</b>, Ferreira, M.T., Wasterlain, S., &amp; Cunha, E.C.
+      where: <i>International Journal of Legal Medicine</i>
+      doi: 10.1007/s00414-014-1050-9
+    - when: "2014"
+      type: Artigo
+      title: "Sex estimation from the tarsal bones in a Portuguese sample: a machine learning approach"
+      authors: Navega, D., <b>Vicente, R.</b>, Vieira, D.N., Ross, A.H., &amp; Cunha, E.C.
+      where: <i>International Journal of Legal Medicine</i>
+      doi: 10.1007/s00414-014-1070-5

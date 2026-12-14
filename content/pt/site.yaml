@@ -1,0 +1,43 @@
+# Textos comuns a todas as páginas (topo, menu, rodapé). Os textos são HTML: & escreve-se &amp;
+search_meta: "Site pessoal de um analista de dados e de negócio, em estilo editorial e académico: fundo cor de papel, títulos com serifa, um projecto em destaque e páginas sobre percurso, formação e experiência."
+meta_description: "Ricardo Vicente, analista de dados e de negócio em Coimbra."
+email: vicentericardo0@gmail.com
+linkedin: https://www.linkedin.com/in/ricardofvicente
+
+home_label: "Ricardo Vicente, página inicial"
+home_crumb: Início
+email_label: Email
+menu_button: Menu
+on_this_page: Nesta página
+lang_label: Idioma
+band: "Métodos estatísticos · Análise de dados · Apoio à decisão"
+footer_place: "Ricardo Vicente · Coimbra, Portugal"
+footer_nav_label: Contacto
+
+menu:
+  - id: about
+    label: Sobre
+    links:
+      - {href: about.html, label: Percurso, note: Da antropologia à análise de dados}
+      - {href: about.html#education, label: Formação, note: Licenciatura e dois mestrados}
+  - id: experience
+    label: Experiência
+    links:
+      - {href: experience.html, label: Funções, note: De 2012 até hoje}
+      - {href: experience.html#skills, label: Competências e ferramentas}
+  - id: research
+    label: Investigação
+    links:
+      - {href: publications.html, label: Publicações, note: "Com revisão por pares, 2014–2020"}
+      - {href: projects.html#isca-k, label: Tese de mestrado, note: "ISCA-k, imputação de dados em falta"}
+  - id: projects
+    label: Projectos
+    href: projects.html
+  - id: notes
+    label: Notes &amp; Insights
+    href: notes.html
+
+# Artigos (Notes & Insights)
+notes_label: Notes &amp; Insights
+all_notes: Todos os artigos
+read_time: "{n} min de leitura"

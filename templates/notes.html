@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% import "partials/macros.html" as m %}
+{% set section = "notes" %}
+{% set scripts = ["filter.js"] %}
+{% set listed = notes | selectattr("listed") | list %}
+{% block main %}
+{{ m.page_head(site, page, base) }}
+
+  <div class="wrap listing">
+    <div class="chips" role="group" aria-label="{{ page.filter_label }}">
+      <button type="button" class="chip is-active" data-filter="all">{{ page.all }}</button>{% for cat in listed | map(attribute="category") | unique %}<button type="button" class="chip" data-filter="{{ cat | lower | replace(" ", "-") }}">{{ cat }}</button>{% endfor %}
+
+    </div>
+    <ol class="notes">
+{% for n in listed %}
+      <li class="note" data-cat="{{ n.category | lower | replace(" ", "-") }}">
+        <div class="note-meta"><span class="label">{{ n.category }}</span><span class="date">{{ n.date | date(lang, short=True) }}</span></div>
+        <div class="note-body">
+          <h2><a href="{{ base }}notes/{{ n.slug }}.html">{{ n.title }}</a></h2>
+          <p>{{ n.summary }}</p>
+        </div>
+        <a class="note-thumb" href="{{ base }}notes/{{ n.slug }}.html" tabindex="-1" aria-hidden="true"><img src="{{ root }}img/notes/{{ n.slug }}.svg" alt="" width="120" height="120"></a>
+      </li>
+{% endfor %}
+    </ol>
+    <p class="listing-note" hidden>{{ page.empty }}</p>
+  </div>
+{% endblock %}

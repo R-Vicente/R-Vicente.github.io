@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% import "partials/macros.html" as m %}
+{% set section = "experience" %}
+{% set scripts = ["sidenav.js"] %}
+{% block main %}
+{{ m.page_head(site, page, base) }}
+
+  <div class="wrap layout">
+{{ m.sidenav(site, [page.roles, page.skills]) }}
+
+    <div class="content">
+      <section id="roles" class="block">
+        <h2>{{ page.roles.heading }}</h2>
+{{ m.entries(page.roles.entries) }}
+      </section>
+
+      <section id="skills" class="block">
+        <h2>{{ page.skills.heading }}</h2>
+        <dl class="skills">
+{% for s in page.skills.tools %}
+          <div class="skill"><dt class="label">{{ s.label }}</dt><dd>{{ s.value }}</dd></div>
+{% endfor %}
+        </dl>
+      </section>
+    </div>
+  </div>
+{% endblock %}

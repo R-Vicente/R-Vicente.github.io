@@ -1,0 +1,43 @@
+# Textos comuns a todas as páginas (topo, menu, rodapé). Os textos são HTML: & escreve-se &amp;
+search_meta: "Personal website of a data and business analyst in an editorial, academic style: warm paper background, serif titles, a featured research project and pages on background, education and experience."
+meta_description: "Ricardo Vicente, data and business analyst based in Coimbra, Portugal."
+email: vicentericardo0@gmail.com
+linkedin: https://www.linkedin.com/in/ricardofvicente
+
+home_label: "Ricardo Vicente, home"
+home_crumb: Home
+email_label: Email
+menu_button: Menu
+on_this_page: On this page
+band: "Statistical methods · Data analysis · Decision support"
+footer_place: "Ricardo Vicente · Coimbra, Portugal"
+footer_nav_label: Contact
+
+menu:
+  - id: about
+    label: About
+    links:
+      - {href: about.html, label: Background, note: From anthropology to data analysis}
+      - {href: about.html#education, label: Education, note: BSc and two MSc degrees}
+  - id: experience
+    label: Experience
+    links:
+      - {href: experience.html, label: Roles, note: 2012 to present}
+      - {href: experience.html#skills, label: Skills and tools}
+  - id: research
+    label: Research
+    links:
+      - {href: publications.html, label: Publications, note: "Peer-reviewed, 2014–2020"}
+      - {href: projects.html#isca-k, label: MSc thesis, note: "ISCA-k, missing-data imputation"}
+  - id: projects
+    label: Projects
+    href: projects.html
+  - id: notes
+    label: Notes &amp; Insights
+    href: notes.html
+
+# Artigos (Notes & Insights)
+notes_label: Notes &amp; Insights
+all_notes: All notes
+read_time: "{n} min read"
+lang_label: Language

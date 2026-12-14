@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% set section = "notes" %}
+{% block title %}{{ page.title }} · Ricardo Vicente{% endblock %}
+{% block main %}
+  <article class="article">
+    <header class="article-head">
+      <div class="wrap narrow">
+        <p class="crumb label"><a href="{{ base }}notes.html">{{ site.notes_label }}</a> / {{ page.category }}</p>
+        <h1>{{ page.title }}</h1>
+        <p class="article-lede">{{ page.lede }}</p>
+        <p class="article-meta"><span class="label">{{ page.category }}</span><span>{{ page.date | date(lang) }}</span><span>{{ site.read_time | replace("{n}", page.minutes | string) }}</span></p>
+      </div>
+    </header>
+
+    <div class="wrap narrow prose article-body">
+{{ page.body }}
+    </div>
+
+    <div class="wrap narrow article-foot">
+      <a href="{{ base }}notes.html"><svg class="arrow back" viewBox="0 0 16 16" aria-hidden="true"><path d="M14 8H3M7 4L3 8l4 4" fill="none" stroke="currentColor" stroke-width="1.3"/></svg> {{ site.all_notes }}</a>
+    </div>
+  </article>
+{% endblock %}

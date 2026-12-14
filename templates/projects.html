@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% import "partials/macros.html" as m %}
+{% set section = "projects" %}
+{% block main %}
+{{ m.page_head(site, page, base) }}
+
+  <div class="wrap listing">
+    <ol class="items">
+{% for p in page.projects %}
+      <li class="item" id="{{ p.id }}">
+        <div class="item-meta"><span class="label">{{ p.category }}</span><span class="date">{{ p.date }}</span></div>
+        <div class="item-body">
+          <h2>{{ p.title }}</h2>
+          <p class="item-sub">{{ p.subtitle }}</p>
+{% for para in p.text %}
+          <p>{{ para }}</p>
+{% endfor %}
+          <div class="tags">{% for t in p.tags %}<span class="tag">{{ t }}</span>{% endfor %}</div>
+          <p class="item-links">{% for l in p.links | default([]) %}<a href="{{ l.href }}">{{ l.label }}</a>{% endfor %}{% if p.soon is defined %}<span class="soon">{{ p.soon }}</span>{% endif %}</p>
+        </div>
+      </li>
+{% endfor %}
+    </ol>
+    <p class="listing-note">{{ page.note }}</p>
+  </div>
+{% endblock %}
